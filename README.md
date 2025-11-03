@@ -247,4 +247,4 @@ All errors return JSON:
 
 ## Students
 
-Adam Farhat & Cyrine Midassi
+Adam Farhat & Cyrine Midassi & Hedi Gaddes
