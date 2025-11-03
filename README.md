@@ -244,21 +244,7 @@ All errors return JSON:
 - `404 Not Found`: Resource not found
 - `500 Internal Server Error`: Server errors
 
-## Deliverables Checklist
 
-- [x] Complete code in GitHub repository
-- [x] Clean package structure (model, repository, service, controller, exception)
-- [x] README.md with context, entities, endpoints, and instructions
-- [x] Postman screenshots in `postman_screenshots/` folder
-- [ ] Add teacher as collaborator: `awadi.hatem@gmail.com`
+## Students
 
-## Notes
-
-- Tables are auto-created by Hibernate on first run (`spring.jpa.hibernate.ddl-auto=update`)
-- To reset the database, drop and recreate it, then restart the application
-- The project uses MySQL 8 (not H2 in-memory)
-- Port 8081 is configured in `application.properties` (changeable via `server.port`)
-
-## Authors
-
-Adam & Cyrine
+Adam Farhat & Cyrine Midassi
